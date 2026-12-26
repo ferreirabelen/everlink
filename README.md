@@ -35,11 +35,6 @@ Inspirado originalmente en la cultura de los fandoms de K-pop, el proyecto explo
 
 [Probar Everlink](https://everlinkproject.netlify.app/)
 
-## 👩‍💻 Desarrollado por
-
-**Belén Ferreira**
-
-[GitHub](https://github.com/ferreirabelen)
 
 ## 🚀 Instalación y ejecución local
 
@@ -56,7 +51,6 @@ git clone https://github.com/ferreirabelen/everlink.git
 
 Desde la carpeta raíz del proyecto:
 
-```bash
 cd frontend
 npm install
 npm run dev
@@ -101,3 +95,7 @@ python app.py
 ```
 
 Una vez iniciados ambos servidores, el frontend y el backend estarán disponibles para trabajar localmente.
+
+## 👩‍💻 Desarrollado por
+
+**Belén Ferreira**
