@@ -40,3 +40,64 @@ Inspirado originalmente en la cultura de los fandoms de K-pop, el proyecto explo
 **Belén Ferreira**
 
 [GitHub](https://github.com/ferreirabelen)
+
+## 🚀 Instalación y ejecución local
+
+### 1. Clonar el repositorio
+
+Abrir una terminal y ejecutar:
+
+```bash
+git clone https://github.com/ferreirabelen/everlink.git
+```
+```
+
+### 1. Configurar el frontend
+
+Desde la carpeta raíz del proyecto:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+### 2. Configurar el backend
+
+volver a la carpeta raíz del proyecto e ingresar a `backend`:
+
+```bash
+cd everlink/backend
+```
+
+Crear un entorno virtual:
+
+```bash
+python -m venv venv
+```
+
+Activarlo en Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+En Linux/macOS:
+
+```bash
+source venv/bin/activate
+```
+
+Instalar las dependencias:
+
+```bash
+pip install -r requirements.txt
+```
+
+Iniciar el servidor:
+
+```bash
+python app.py
+```
+
+Una vez iniciados ambos servidores, el frontend y el backend estarán disponibles para trabajar localmente.
